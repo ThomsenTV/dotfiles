@@ -243,7 +243,7 @@ fi
 # some more ls aliases
 alias ll='ls -al'
 alias la='ls -A'
-alias l='ls -CF'
+alias l='tree -L 1 -al'
 # mv alias
 alias mv='mv -n '
 # custom aliases and functions
