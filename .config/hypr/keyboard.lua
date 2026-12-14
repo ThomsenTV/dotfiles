@@ -13,7 +13,7 @@ hl.config({
         sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
         touchpad = {
-            disable_while_typing = true,
+            disable_while_typing = false,
             middle_button_emulation = true,
             tap_to_click = true,
             natural_scroll = false,
